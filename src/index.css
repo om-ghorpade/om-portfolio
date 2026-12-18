@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #FAFAFA;
+  --color-surface: #FFFFFF;
+  --color-border: #E4E4E7;
+  --color-ink: #18181B;
+  --color-slate: #52525B;
+  --color-accent: #4F46E5;
+  --font-sans: "Plus Jakarta Sans", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FAFAFA;
+  color: #18181B;
+}
+
+.dot-grid {
+  background-image: radial-gradient(#D4D4D8 1px, transparent 1px);
+  background-size: 24px 24px;
+}

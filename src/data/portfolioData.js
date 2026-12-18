@@ -1,0 +1,92 @@
+export const profile = {
+  name: "Om Ghorpade",
+  role: "Java Backend & Full-Stack Developer",
+  summary:
+    "B.Sc. CS graduate & M.Sc. CS candidate at SPPU building reliable backend systems and web apps with Java, Spring Boot, React, and SQL.",
+  email: "omghorpadee@gmail.com",
+  location: "Open to Work in Pune, Mumbai, Bangalore, and Hyderabad",
+  github: "https://github.com/CodeRed2410",
+  linkedin: "https://www.linkedin.com/in/om-ghorpade-50407131a/",
+  resumeUrl: "/Om_Ghorpade_Resume.pdf",
+};
+
+export const projects = [
+  {
+    id: "hrms-sql-optimization",
+    title: "HRMS Database & SQL Performance Optimization",
+    category: "Backend / SQL",
+    problem: "Slow backend database queries affecting employee reporting and lookups.",
+    contribution:
+      "Audited and optimized relational SQL queries and backend performance architecture.",
+    stack: ["SQL", "MySQL", "Database Design", "Backend"],
+    github: "#",
+    demo: "",
+  },
+  {
+    id: "trip-next",
+    title: "Trip.Next Full-Stack Travel Booking App",
+    category: "Full-Stack",
+    problem: "Needed a structured travel package and booking management platform.",
+    contribution:
+      "Built the full-stack application with a relational MySQL schema and booking workflows.",
+    stack: ["PHP", "CodeIgniter 3", "MySQL", "JavaScript"],
+    github: "#",
+    demo: "",
+  },
+  {
+    id: "evm-java",
+    title: "Electronic Voting Machine (EVM) System",
+    category: "Core Java / SQL",
+    problem: "Simulating secure, validated vote recording with strong data integrity.",
+    contribution:
+      "Developed core voting logic, validation, and database storage using OOP principles.",
+    stack: ["Core Java", "SQL", "OOP"],
+    github: "#",
+    demo: "",
+  },
+  {
+    id: "entrepreneurial-chronicles",
+    title: "The Entrepreneurial Chronicles",
+    category: "Frontend",
+    problem: "Modernizing the About Us experience for a digital magazine.",
+    contribution:
+      "Designed and built a fast, responsive web page during my internship at Intellisys.",
+    stack: ["React", "Vite", "Tailwind CSS"],
+    github: "#",
+    demo: "",
+  },
+];
+
+export const experience = [
+  {
+    title: "Software Development Intern",
+    org: "Intellisys IT Solutions Pvt. Ltd.",
+    period: "3 Months (2026)",
+    detail: "Collaborated on responsive web projects using React, Node, Sanity, and Angular.",
+  },
+  {
+    title: "Core Java & Web Development Training",
+    org: "QSpiders, Pune",
+    period: "2026",
+    detail: "Hands-on training in Core Java (OOP, Collections, Exception Handling, Multithreading), SQL, and web development.",
+  },
+  {
+    title: "M.Sc. Computer Science",
+    org: "Savitribai Phule Pune University (SPPU)",
+    period: "Pursuing (Sem I Completed)",
+    detail: "Focused on advanced computer science fundamentals and systems.",
+  },
+  {
+    title: "B.Sc. Computer Science",
+    org: "Savitribai Phule Pune University (SPPU)",
+    period: "Graduated 2026 — A Grade",
+    detail: "Strong foundation in Core Java, SQL, OOP, and Web Development.",
+  },
+];
+
+export const skills = [
+  { category: "Languages", items: ["Core Java", "SQL", "JavaScript", "C", "PHP"] },
+  { category: "Backend", items: ["Spring Boot", "CodeIgniter 3", "REST APIs"] },
+  { category: "Frontend", items: ["React", "HTML5", "CSS3", "Tailwind CSS"] },
+  { category: "Tools & Testing", items: ["Git / GitHub", "Vercel", "MySQL", "Selenium WebDriver"] },
+];
