@@ -23,7 +23,7 @@ A clean, responsive personal portfolio built with **React**, **Vite**, and **Tai
 - **Frontend:** React, Vite
 - **Styling:** Tailwind CSS v4
 - **Icons:** Lucide React + inline SVGs
-- **Deployment:** Vercel *(or GitHub Pages)*
+- **Deployment:** Vercel 
 
 ---
 
