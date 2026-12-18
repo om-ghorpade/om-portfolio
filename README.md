@@ -2,7 +2,7 @@
 
 A clean, responsive personal portfolio built with **React**, **Vite**, and **Tailwind CSS v4** using a minimalist light-mode ("Crisp Paper") design. Built to showcase my software development projects, internship experience, technical training, and core skills for entry-level **Java Backend** and **Full-Stack Developer** roles.
 
-🔗 **Live Demo:** https://YOUR-VERCEL-URL.vercel.app  
+🔗 **Live Demo:**[ https://YOUR-VERCEL-URL.vercel.app ](https://om-portfolio-amber.vercel.app/)
 📄 **Resume:** Included in `public/Om_Ghorpade_Resume.pdf`
 
 ---
@@ -77,5 +77,6 @@ Location: Pune, Maharashtra, India
 GitHub: https://github.com/CodeRed2410
 
 LinkedIn: https://www.linkedin.com/in/om-ghorpade-50407131a/
+
 
 Built with React, Vite, and Tailwind CSS.
