@@ -1,16 +1,81 @@
-# React + Vite
+# Om Ghorpade — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive personal portfolio built with **React**, **Vite**, and **Tailwind CSS v4** using a minimalist light-mode ("Crisp Paper") design. Built to showcase my software development projects, internship experience, technical training, and core skills for entry-level **Java Backend** and **Full-Stack Developer** roles.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** https://YOUR-VERCEL-URL.vercel.app  
+📄 **Resume:** Included in `public/Om_Ghorpade_Resume.pdf`
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Minimalist "Crisp Paper" Theme** — Clean dot-grid hero section, high-contrast typography, and consistent spacing powered by Tailwind CSS v4 `@theme` tokens.
+- **Centralized Data Architecture** — All profile info, projects, experience, training, education, and skills live in `src/data/portfolioData.js` for fast, zero-hassle updates.
+- **Direct Gmail Compose Integration** — Email links open a pre-filled Gmail compose window (with subject and body) instead of forcing local `mailto:` clients like Outlook.
+- **Resume Viewer / Download** — Direct access to `Om_Ghorpade_Resume.pdf` served from `public/`.
+- **Responsive Across Devices** — Mobile-friendly navigation, project grid, and timeline layout.
+- **Custom Inline Brand SVGs** — Clean GitHub and LinkedIn icons without deprecated `lucide-react` brand imports.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite
+- **Styling:** Tailwind CSS v4
+- **Icons:** Lucide React + inline SVGs
+- **Deployment:** Vercel *(or GitHub Pages)*
+
+---
+
+## 📂 Project Structure
+
+```text
+om-portfolio/
+├── public/
+│   └── Om_Ghorpade_Resume.pdf
+├── src/
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Projects.jsx
+│   │   ├── Experience.jsx
+│   │   ├── Skills.jsx
+│   │   └── Contact.jsx
+│   ├── data/
+│   │   └── portfolioData.js
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+
+🚀 Run Locally
+Clone the repository
+
+Bash
+git clone https://github.com/CodeRed2410/om-portfolio.git
+cd om-portfolio
+Install dependencies
+
+Bash
+npm install
+Start the development server
+
+Bash
+npm run dev
+Build for production
+
+Bash
+npm run build
+
+📬 Contact
+Email: omghorpadee@gmail.com
+
+Location: Pune, Maharashtra, India
+
+GitHub: https://github.com/CodeRed2410
+
+LinkedIn: https://www.linkedin.com/in/om-ghorpade-50407131a/
+
+Built with React, Vite, and Tailwind CSS.
