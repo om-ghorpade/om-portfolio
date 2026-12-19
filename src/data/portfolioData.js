@@ -19,7 +19,7 @@ export const projects = [
     contribution:
       "Audited and optimized relational SQL queries and backend performance architecture.",
     stack: ["SQL", "MySQL", "Database Design", "Backend"],
-    github: "#",
+    github: "https://github.com/vaishnavsawant1994-stack/HRMS-NEW",
     demo: "",
   },
   {
@@ -29,9 +29,9 @@ export const projects = [
     problem: "Needed a structured travel package and booking management platform.",
     contribution:
       "Built the full-stack application with a relational MySQL schema and booking workflows.",
-    stack: ["PHP", "CodeIgniter 3", "MySQL", "JavaScript"],
-    github: "#",
-    demo: "",
+    stack: ["Html5","Css3","Java","JavaScript","Spring Boot", "MySQL" ],
+    github: "https://github.com/CodeRed2410/Hotel-Booking-_Website",
+    demo: "https://your-link.com",
   },
   {
     id: "evm-java",
@@ -40,8 +40,8 @@ export const projects = [
     problem: "Simulating secure, validated vote recording with strong data integrity.",
     contribution:
       "Developed core voting logic, validation, and database storage using OOP principles.",
-    stack: ["Core Java", "SQL", "OOP"],
-    github: "#",
+    stack: ["Core Java", "SQL", "OOP", "Collections"],
+    github: "https://github.com/CodeRed2410/EVM_Projects",
     demo: "",
   },
   {
@@ -61,7 +61,7 @@ export const experience = [
   {
     title: "Software Development Intern",
     org: "Intellisys IT Solutions Pvt. Ltd.",
-    period: "3 Months (2026)",
+    period: "6 Months (2026)",
     detail: "Collaborated on responsive web projects using React, Node, Sanity, and Angular.",
   },
   {
@@ -80,13 +80,13 @@ export const experience = [
     title: "B.Sc. Computer Science",
     org: "Savitribai Phule Pune University (SPPU)",
     period: "Graduated 2026 — A Grade",
-    detail: "Strong foundation in Core Java, SQL, OOP, and Web Development.",
+    detail: "Covered core CS fundamentals (programming, DSA, OS, networking) alongside practical labs, AI, and cybersecurity.",
   },
 ];
 
 export const skills = [
-  { category: "Languages", items: ["Core Java", "SQL", "JavaScript", "C", "PHP"] },
-  { category: "Backend", items: ["Spring Boot", "CodeIgniter 3", "REST APIs"] },
+  { category: "Languages", items: ["Core Java","Python", "C#","SQL", "JavaScript"] },
+  { category: "Backend", items: ["Spring Boot", "Microservices", "REST APIs","Hibernate","Web services "] },
   { category: "Frontend", items: ["React", "HTML5", "CSS3", "Tailwind CSS"] },
-  { category: "Tools & Testing", items: ["Git / GitHub", "Vercel", "MySQL", "Selenium WebDriver"] },
+  { category: "Tools & Testing", items: ["Git / GitHub", "Linux","Eclipse","VS Code","Vercel", "MySQL", "Selenium"] },
 ];

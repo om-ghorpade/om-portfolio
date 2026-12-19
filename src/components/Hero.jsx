@@ -7,7 +7,8 @@ export default function Hero() {
     "Hi Om,\n\nI came across your portfolio and would like to connect regarding a software development opportunity.\n\nBest regards,\n"
 );
 const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}&su=${subject}&body=${body}`;
-  return (
+
+return (
     <section className="dot-grid border-b border-border">
       <div className="max-w-5xl mx-auto px-6 py-20 md:py-28">
         <div className="inline-flex items-center gap-2 bg-surface border border-border rounded-full px-3.5 py-1 text-xs font-mono text-slate mb-6">
