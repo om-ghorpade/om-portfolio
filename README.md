@@ -54,7 +54,7 @@ om-portfolio/
 Clone the repository
 
 Bash
-git clone https://github.com/CodeRed2410/om-portfolio.git
+git clone https://github.com/om-ghorpade/om-portfolio.git
 cd om-portfolio
 Install dependencies
 
@@ -74,7 +74,7 @@ Email: omghorpadee@gmail.com
 
 Location: Pune, Maharashtra, India
 
-GitHub: https://github.com/CodeRed2410
+GitHub: https://github.com/om-ghorpade
 
 LinkedIn: https://www.linkedin.com/in/om-ghorpade-50407131a/
 

@@ -5,7 +5,7 @@ export const profile = {
     "B.Sc. CS graduate & M.Sc. CS candidate at SPPU building reliable backend systems and web apps with Java, Spring Boot, React, and SQL.",
   email: "omghorpadee@gmail.com",
   location: "Open to Work in Pune, Mumbai, Bangalore, and Hyderabad",
-  github: "https://github.com/CodeRed2410",
+  github: "https://github.com/om-ghorpade",
   linkedin: "https://www.linkedin.com/in/om-ghorpade-50407131a/",
   resumeUrl: "/Om_Ghorpade_Resume.pdf",
 };
@@ -30,7 +30,7 @@ export const projects = [
     contribution:
       "Built the full-stack application with a relational MySQL schema and booking workflows.",
     stack: ["Html5","Css3","Java","JavaScript","Spring Boot", "MySQL" ],
-    github: "https://github.com/CodeRed2410/Hotel-Booking-_Website",
+    github: "https://github.com/om-ghorpade/Hotel-Booking-_Website",
     demo: "https://your-link.com",
   },
   {
@@ -41,7 +41,7 @@ export const projects = [
     contribution:
       "Developed core voting logic, validation, and database storage using OOP principles.",
     stack: ["Core Java", "SQL", "OOP", "Collections"],
-    github: "https://github.com/CodeRed2410/EVM_Projects",
+    github: "https://github.com/om-ghorpade/EVM_Projects",
     demo: "",
   },
   {
